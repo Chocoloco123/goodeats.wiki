@@ -22,4 +22,7 @@ Restaurant Form
 Review Form
 * Logged in users can create, edit, and delete their review
 
+Photos Page
+* All users can view images of the restaurant
+* Logged in users can create, edit, and delete their image(s)
 
