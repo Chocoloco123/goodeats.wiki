@@ -19,4 +19,7 @@ Restaurant Form
 
 * Logged in users can create, edit, and delete their restaurant 
 
+Review Form
+* Logged in users can create, edit, and delete their review
+
 
