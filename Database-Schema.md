@@ -1,4 +1,4 @@
-![goodeats_db_schema](https://res.cloudinary.com/dsz4sha80/image/upload/v1639437106/Yelp_Clone_2_hbyf2z.png)
+![goodeats_db](https://res.cloudinary.com/dsz4sha80/image/upload/v1639439416/Yelp_Clone_3_pgtd3h.png)
 
 ---
 
@@ -42,7 +42,6 @@ Table Business {
   stars decimal
   review_count int
   is_open int
-  imageUrl varchar
   categoryId int
   hours text
   ownerId int 
@@ -57,8 +56,17 @@ Table Categories {
   updated_at timestamp
 }
 
+Table Images {
+  id int PK
+  imageUrl varchar
+  businessId int
+  userId int
+}
+
 Ref: Users.id < Business.ownerId
 Ref: Users.id < Reviews.userId
 Ref: Business.id < Reviews.businessId
 Ref: Categories.id < Business.categoryId
+Ref: Business.id < Images.businessId
+Ref: Users.id < Images.userId
 ```
