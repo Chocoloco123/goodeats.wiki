@@ -1,4 +1,4 @@
-![goodeats_db](https://res.cloudinary.com/dsz4sha80/image/upload/v1639439416/Yelp_Clone_3_pgtd3h.png)
+![goodeats_db_schema](https://res.cloudinary.com/dsz4sha80/image/upload/v1639459564/Yelp_Clone_4_c5xxw9.png)
 
 ---
 
@@ -45,6 +45,7 @@ Table Business {
   categoryId int
   hours text
   ownerId int 
+  imageUrl varchar
   createdAt timestamp
   updatedAt timestamp
 }
