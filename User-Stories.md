@@ -298,6 +298,13 @@ A logged in user should be able to add images for restaurants to be shown on the
 
 **UserStory**
 
+A user can see images for a given restaurant.
+
+**Acceptance Criteria**
+- [ ] Any user should be able to see images for a restaurant
+
+**UserStory**
+
 A logged in user (who added an image) should be able to delete an image/images they added for the restaurant.
 
 **Acceptance Criteria**
