@@ -15,6 +15,7 @@ Live Link: [Goodeats](https://goodeatsapp.herokuapp.com/)
 * Wireframe page layouts
 
 ## [Redux State](https://github.com/Chocoloco123/goodeats/wiki/Redux-State)
+* Slices of state examples
 
 ## [Routes](https://github.com/Chocoloco123/goodeats/wiki/Frontend-&-API-Routes)
 * Frontend and API routes 
