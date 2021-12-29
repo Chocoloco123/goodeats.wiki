@@ -2,6 +2,8 @@
 
 Live Link: [Goodeats](https://goodeatsapp.herokuapp.com/)
 
+Goodeats is a Yelp clone meant for foodies to share insights on their favorite restaurants. Users can create restaurants and add reviews to a community of food lovers around the world.
+
 ## [MVP Features List](https://github.com/Chocoloco123/goodeats/wiki/MVP-Feature-List)
 * List of the features for this app
 
