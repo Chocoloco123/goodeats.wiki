@@ -24,21 +24,21 @@
 
 # API Routes
 
-### Landing Page
-`GET '/'` 
-
-### Login Form
+### Login
 `GET '/login'`
 
 `POST '/login'`
 
-### Sign up Form
+### Sign up
 `GET '/sign-up'`
 
 `POST '/sign-up'`
 
 ### Log out
 `POST '/logout'`
+
+### Landing Page (All Restaurants)
+`GET '/'` 
 
 ### Single Restaurant Page 
 `GET '/<int:id>'`
@@ -52,7 +52,7 @@
 ### Delete Restaurant 
 `GET DELETE '/<int:id>/delete'`
 
-### Restaurant Reviews
+### Single Restaurant's Reviews
 `GET '/<int:id>'`
 
 ### Add Review
