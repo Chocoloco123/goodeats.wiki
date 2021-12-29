@@ -8,4 +8,4 @@
 
 ## [Wireframes](https://github.com/Chocoloco123/goodeats/wiki/Wireframes)
 
-## [Routes]()
+## [Routes](https://github.com/Chocoloco123/goodeats/wiki/Frontend-&-API-Routes)
