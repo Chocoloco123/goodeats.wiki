@@ -1,25 +1,66 @@
 # Frontend Routes
 
-## '/' 
+### Landing Page
+`'/'`
 
-Landing Page
+### About Page
 
-## '/About' 
+`'/About'` 
 
-About Page
+### Restaurant Page
 
-## '/restaurants/:id' 
+`'/restaurants/:id'` 
 
-Restaurant Page
+### New Restaurant Form Page
 
-## '/restaurants/new_restaurant' 
+`'/restaurants/new_restaurant'` 
 
-New Restaurant Form Page
+### Edit Restaurant Form Page
 
-## '/restaurants/:id/edit' 
+`'/restaurants/:id/edit'` 
 
-Edit Restaurant Form Page
+### Edit Review Form Page
+`'/restaurants/:id/reviews/:reviewId/edit'`
 
-## '/restaurants/:id/reviews/:reviewId/edit' 
+# API Routes
 
-Edit Review Form Page
+### Landing Page
+`GET '/'` 
+
+### Login Form
+`GET '/login'`
+
+`POST '/login'`
+
+### Sign up Form
+`GET '/sign-up'`
+
+`POST '/sign-up'`
+
+### Log out
+`POST '/logout'`
+
+### Single Restaurant Page 
+`GET '/<int:id>'`
+
+### Add Restaurant 
+`POST '/new'`
+
+### Update Restaurant 
+`GET PATCH '/<int:id>/edit'`
+
+### Delete Restaurant 
+`GET DELETE '/<int:id>/delete'`
+
+### Restaurant Reviews
+`GET '/<int:id>'`
+
+### Add Review
+`POST '/<int:id/new'`
+
+### Update Review
+`GET PUT '/<int:id>/edit'`
+
+### Delete Review
+`DELETE '/<int:reviewId>/delete'`
+ 
