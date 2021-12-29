@@ -1,5 +1,7 @@
 # Welcome to the Goodeats Wiki Page!
 
+Live Link: [Goodeats](https://goodeatsapp.herokuapp.com/)
+
 ## [MVP Features List](https://github.com/Chocoloco123/goodeats/wiki/MVP-Feature-List)
 * List of the features for this app
 
